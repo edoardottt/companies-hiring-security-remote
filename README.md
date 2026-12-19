@@ -219,7 +219,7 @@ Places to find remote job postings:
 * [jobgether.com](https://jobgether.com/)
 * [Himalayas](https://himalayas.app/jobs/security)
 * [Ninjajobs](https://ninjajobs.org/)
-* [CyberJobs.cc](https://cyberjobs.cc/remote-cybersecurity-jobs?utm_source=edoardottt-remote-security)
+* [CyberJobs.cc](https://cyberjobs.cc/remote-cybersecurity-jobs)
 * [airocketships.co](https://www.airocketships.co/)
 * [remoterocketship.com](https://www.remoterocketship.com/)
 * [virtualvocations.com](https://www.virtualvocations.com/)
