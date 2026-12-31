@@ -229,6 +229,7 @@ Places to find remote job postings:
 * [wellfound.com](https://wellfound.com/)
 * [dice.com](https://www.dice.com/)
 * [otta.com](https://app.otta.com/)
+* [remoet.dev](https://www.remoet.dev/)
 
 Other lists
 
